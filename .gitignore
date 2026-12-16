@@ -1,0 +1,18 @@
+# Build outputs & caches
+app/build/
+app/.dart_tool/
+app/android/.gradle/
+**/__pycache__/
+*.pyc
+
+# Machine-specific / local
+app/android/local.properties
+app/.idea/
+*.iml
+.DS_Store
+
+# Runtime data (local SQLite DB)
+server/runtime/
+
+# Earlier hosted preview checkout (separate nested git repo)
+mobile-ui/

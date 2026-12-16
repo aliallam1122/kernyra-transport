@@ -1,0 +1,36 @@
+name: kernyra_transportation
+description: KERNYRA employee and driver transportation app.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ^3.13.5
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^21.0.0
+  flutter_localizations:
+    sdk: flutter
+  flutter_map: ^8.3.2
+  flutter_svg: ^2.2.0
+  geolocator: ^14.1.2
+  http: ^1.6.0
+  latlong2: ^0.10.1
+  mobile_scanner: ^7.5.0
+  qr_flutter: ^4.1.0
+  shared_preferences: ^2.5.6
+  timezone: ^0.11.2
+  url_launcher: ^6.3.3
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brand/
+  fonts:
+    - family: IBMPlex
+      fonts:
+        - asset: assets/fonts/IBMPlexSansArabic-Regular.ttf
+        - asset: assets/fonts/IBMPlexSansArabic-Bold.ttf
+          weight: 700
